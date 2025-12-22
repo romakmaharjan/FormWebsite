@@ -1,0 +1,22 @@
+<h1>New Submission</h1>
+
+<%= form_with(model: @submission, url: submissions_path, local: true) do |form| %>
+  <div>
+    <%= form.label :name %>
+    <%= form.text_field :name %>
+  </div>
+
+  <div>
+    <%= form.label :address %>
+    <%= form.text_area :address %>
+  </div>
+
+  <div>
+    <%= form.label :contact_no %>
+    <%= form.text_field :contact_no %>
+  </div>
+
+  <div>
+    <%= form.submit "Create Submission" %>
+  </div>
+<% end %>
